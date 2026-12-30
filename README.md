@@ -1,4 +1,4 @@
-[Lab2A](Lab2A.ai)
+[Lab2A](https://Lab2A.ai)
 
 previously Clique, FlexComm.
 
