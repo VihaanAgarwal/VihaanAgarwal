@@ -1,4 +1,4 @@
-[Lab2A](https://github.com/Lab2A)
+[Lab2A](Lab2A.ai)
 
 previously Clique, FlexComm.
 
